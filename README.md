@@ -1,12 +1,11 @@
 # KIRU CORE
 
-**Made By: Txzp AirFlow**
+**Txzp**
 
 A modular Claude plugin with 20 focused skills for efficient work, independent judgment, original ideas, clean code, polished websites, research, video production, memory discipline, and reliable delivery.
 
 ## Install
 
-1. Extract the ZIP.
 2. Add the `kiru-core` folder as a local Claude Code plugin, or install it through your plugin marketplace workflow.
 3. Enable the plugin and restart the session if needed.
 
