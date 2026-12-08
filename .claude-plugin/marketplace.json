@@ -1,0 +1,14 @@
+{
+  "name": "airflow",
+  "description": "Txzp AirFlow plugins",
+  "owner": {
+    "name": "Txzp AirFlow"
+  },
+  "plugins": [
+    {
+      "name": "kiru-core",
+      "source": "./",
+      "description": "A modular operating system for efficient reasoning, original ideas, disciplined coding, polished web design, research, video work, and professional delivery."
+    }
+  ]
+}
